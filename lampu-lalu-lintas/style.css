@@ -1,0 +1,84 @@
+body{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px 40px;
+    background-color: blueviolet;
+}
+
+.kontainer{
+    text-align: center;
+    background-color: white;
+    padding: 2em;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.lampu-traffic{
+    background-color: black;
+    width: 120px;
+    margin: 0 auto 2em;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.lampu{
+    width: 80px;
+    height: 80px;
+    margin: 15px auto;
+    border-radius: 50%;
+    opacity: 0.3;
+    transition: opacity 0.3s ease;
+    box-shadow: 0.3s ease;
+}
+
+
+.lampu.merah{
+    background-color: red;
+}
+
+.lampu.kuning{
+    background-color: yellow;
+}
+
+.lampu.hijau{
+    background-color: green;
+}
+
+.lampu.nyala{
+    opacity: 1;
+    box-shadow: 0 0 30px currentColor;
+    animation: berkedip 0.5s ease-in-out;   
+}
+
+@keyframes berkedip{
+    0%, 100% {transform: scale(1); }
+    50% {transform: scale(1.1); }
+}
+
+.kontrol, .kontrol-manual{
+    margin: 1em 0;
+}
+
+.tombol{
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 5px;
+    background-color: blue;
+    color: white;
+}
+
+.tombol.manual{
+    background-color: black;
+    color: white;
+}
+
+p{
+    font-weight: bold;
+    font-size: large;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}

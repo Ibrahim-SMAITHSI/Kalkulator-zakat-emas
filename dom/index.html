@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .contoh {
+            font-weight: 5px;
+            font-size: 30px;
+        }
+
+        .contoh.kecil {
+            font-size: 20px;
+            font-weight: 5px;
+            color: red;
+        }
+
+        .contoh.besar {
+            font-size: 100px;
+            font-weight: 500;
+            color: blue;
+        }
+
+        .contoh.reset {
+            font-weight: 12px;
+        }
+
+        .contoh.lebih-besar {
+            font-size: 64px;
+        }
+    </style>
+</head>
+<body>
+    <div class="contoh">Isi dari Contoh</div>
+        <button id="tombol-kecil">Jadi Kecil</button>
+        <button id="tombol-besar">Jadi Besar</button>
+        <button id="tombol-reset">Reset</button>
+        <button id="tombol-toggle">toggle</button>
+    
+
+    <script>
+        const tombolKecil = document.getElementById("tombol-kecil");
+        const tombolBesar = document.getElementById("tombol-besar");
+        const tombolReset = document.getElementById("tombol-reset");
+        const tombolToggle = document.getElementById("tombol-toggle");
+
+        let contoh = document.getElementsByClassName("contoh");
+
+        tombolKecil.addEventListener("click", function() {
+            contoh[0].classList.add("kecil");
+            contoh[0].classList.remove("lebih-besar");
+
+            contoh[0].style.color = "green";
+            contoh[0].style.fontweight = "bold";
+
+        });
+
+        tombolBesar.addEventListener("click", function() {
+            contoh[0].classList.add("lebih-besar");
+            contoh[0].classList.remove("kecil");
+
+        });
+
+        tombolReset.addEventListener("click", function() {
+            contoh[0].classList.remove("lebih-besar");
+            contoh[0].classList.remove("kecil");
+        });
+
+        tombolToggle.addEventListener("click", function() {
+            contoh[0].classList.toggle("lebih-besar");
+        })
+
+        
+    </script>
+</body>
+</html>
